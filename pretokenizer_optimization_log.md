@@ -186,6 +186,3 @@ Key lessons:
 - Multi-pass approaches lose to single-pass due to memory bandwidth, even when branch-free.
 - PGO doesn't help when the bottleneck is data-dependent branches.
 - ILP exploitation via dual cursors provides free speedup by filling pipeline bubbles.
-
-
-
